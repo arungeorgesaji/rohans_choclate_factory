@@ -1,8 +1,8 @@
 # rohans_choclate_factory
 
-Yo if you are reading, here are the main things to work on: 
+4 friends decide to create a choclate factory together. Rohan one of them decided to abandon the project, the story is a psycological thriller about this. A visual novel made in renpy
 
-1. Music 
-2. Scenes like actual backgrounds, work with transitions script. 
+Try it out at https://arunchess.itch.io/rohans-choclate-factory
+
 
 
