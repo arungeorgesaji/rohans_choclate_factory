@@ -1,0 +1,5 @@
+image bg room = Solid("#303747")
+image bg factory = Solid("#694637")
+image bg memory = Solid("#b97d51")
+image bg dream = Solid("#44364f")
+image bg cafe = Solid("#80634f")
