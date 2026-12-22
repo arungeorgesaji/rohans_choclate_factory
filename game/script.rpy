@@ -1,4 +1,5 @@
 label start:
+    play music "music/kingsfall.mp"
     if persistent.true_ending:
         menu:
             "Begin Eli's story":
